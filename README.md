@@ -1,2 +1,2 @@
 # .github
-Intelligence, thoughtfully built. Engineering lightweight AI models, debiased datasets, and reliable agentic systems.
+Independent Research & Development (R&D) lab building foundational software, developer tools, and experimental systems across domains.
