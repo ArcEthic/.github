@@ -18,4 +18,4 @@ We are an independent Research & Development (R&D) lab building foundational sof
 - **[`ArcEthic/prompt-reply-relevance-v2`](https://huggingface.co/datasets/ArcEthic/prompt-reply-relevance-v2)** —  Make sure to check it out! 
 
 ### 🔗 Links
-[Website](https://arcethic.ct.ws) · [GitHub](https://github.com/ArcEthic) · [X (@ArcEthic)](https://x.com/ArcEthic) · [Contact](mailto:arcethic.official@gmail.com)
+[Website](https://arcethic.ct.ws) · [X (@ArcEthic)](https://x.com/ArcEthic) · [Contact](mailto:arcethic.official@gmail.com)
