@@ -15,7 +15,10 @@ We are an independent Research & Development (R&D) lab building foundational sof
 - **Experimental Systems:** Prototyping novel architectures across domains—from stateful multi-agent pipelines to cross-platform runtime tools.
 
 ### 📦 Latest Release
-- **[`ArcEthic/prompt-reply-relevance-v2`](https://huggingface.co/datasets/ArcEthic/prompt-reply-relevance-v2)** —  Make sure to check it out! 
+- **[`ArcEthic/addr-TinyBERT-L6-v1`](https://huggingface.co/ArcEthic/addr-TinyBERT-L6-v1)** —  Make sure to check it out! 
+
+- **[`ArcEthic/prompt-reply-relevance-v2`](https://huggingface.co/datasets/ArcEthic/prompt-reply-relevance-v2)**
+
 
 ### 🔗 Links
 [Website](https://arcethic.ct.ws) · [X (@ArcEthic)](https://x.com/ArcEthic) · [Contact](mailto:arcethic.official@gmail.com)
